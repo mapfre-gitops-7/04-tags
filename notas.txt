@@ -1,0 +1,6 @@
+# Notas del proyecto
+
+Este archivo se usa durante el laboratorio interactivo para practicar
+operaciones de Git relacionadas con tags y versionado.
+
+Puedes editarlo libremente durante los ejercicios.
